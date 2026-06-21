@@ -37,6 +37,44 @@
 
 #v(1cm)
 
+== Exercícios propostos
+
++ Lançam-se três moedas. Enumerar o espaço amostral e os eventos:
+  #set enum(numbering: "a)")
+  + faces iguais;
+  + cara na 1ª moeda;
+  + coroa na 2ª e 3ª moedas.
+
+  #solution([
+    - Espaço Amostral: 
+    $
+      Omega = {(c, c, c), (c, c, r), (c, r, c), (c, r, r), (r, r, r), (r, r, c), (r, c, r), (r, c, c)};
+    $
+    - faces iguais: $A = {(c, c, c), (r, r, r)}$;
+    - cara na 1ª moeda: $B = {(c, c, c), (c, c, r), (c, r, c), (c, r, r)}$;
+    - coroa na 2ª e 3ª moedas: $C = {(c, r, r), (r, r, r)}$
+  ])
+
++ Considere a experiência que consiste em pesquisar famílias com três crianças, em relação ao sexo delas, segundo a ordem de nascimento. Enumerar os eventos:
+  #set enum(numbering: "a)")
+  + ocorrência de dois filhos do sexo masculino;
+    #solution([
+      Utilizemos a notação: 
+      - $F$: Criança do sexo feminino;
+      - $M$: Criança do sexo masculino.
+
+      Então, o espaço amostral do experimento é:
+      $
+        Omega = {&(F, F, F), (F, F, M), (F, M, F), (F, M, M),\
+        &(M, M, M), (M, M, F), (M, F, M), (M, F, F)}
+      $ 
+      O evento "ocorrência de dois "
+    ]) 
+  + ocorrência de pelo menis um filho do sexo masculino;
+  + ocorrência de no máximo duas crianças do sexo feminino.
+
+
+
 // + Determinie as assíntotas verticais da função $f(t) = sec(t)$.
 //   #solution([
 //     Lembrando que $sec(t) = 1/cos(t)$, a função $f(t)$ possui pontos de indeterminação nos valores de $t$ para os quais $cos(t) = 0$, ou seja, $f(t)$ não está definida para $t$ tal que:
