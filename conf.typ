@@ -3,8 +3,8 @@
 #import "@preview/cetz-plot:0.1.3"
 #import "@preview/lilaq:0.5.0" as lq
 
-#let primary-color = rgb("#c91437")
-#let secondary-color = rgb("#808387")
+#let primary-color = rgb("#cf1c22")
+#let secondary-color = rgb("#fefd02")
 
 
 #let darkred = rgb("#b00008")
@@ -55,7 +55,7 @@
   let book_authors = book.authors.flatten().map(a => a.short-name).join("; ")
   let book_subtitle = if book.subtitle != none {". : #book.subtitle"} else {""}
 
-  let references = text(weight: "light")[#upper(book_authors) #text(weight: "bold")[#book.title]#book_subtitle. #book.address: #book.press, #book.year.]
+  let references = text(weight: "light")[#upper(book_authors) #text(weight: "bold")[#book.title]: #book.subtitle. #book.address: #book.press, #book.year.]
 
 
   set page(
